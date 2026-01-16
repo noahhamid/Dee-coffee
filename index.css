@@ -1,0 +1,92 @@
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base transitions for background and text */
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: #FDFBF7;
+  color: #4A3728; /* Coffee Brown */
+  overflow-x: hidden;
+  transition: background-color 0.5s cubic-bezier(0.4, 0, 0.2, 1), color 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.dark body {
+  background-color: #121212;
+  color: #f5f5f5;
+}
+
+.font-display {
+  font-family: 'Playfair Display', serif;
+}
+.text-balance {
+  text-wrap: balance;
+}
+.gold-accent {
+  color: #c8a46e;
+}
+.bg-gold-accent {
+  background-color: #c8a46e;
+}
+.border-gold-accent {
+  border-color: #c8a46e;
+}
+.bg-coffee-green {
+  background-color: #0f291e;
+}
+.text-coffee-green {
+  color: #0f291e;
+}
+
+/* Modern Scroll Reveal Animation */
+.reveal {
+  opacity: 0;
+  will-change: opacity, transform;
+  transition: opacity 1.2s ease-out, transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-up {
+  transform: translateY(40px);
+}
+
+.reveal-left {
+  transform: translateX(-60px);
+}
+
+.reveal-right {
+  transform: translateX(60px);
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Enhanced Hero Animation */
+.fade-in-up {
+  animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  opacity: 0;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+    filter: blur(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+/* Utility for hiding scrollbars */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
